@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ShopFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="logo-title">
+            <span class="logo">S</span>
+            <span class="site-title">ShopFlow</span>
+        </div>
+        <div class="search-bar">
+            <input type="search" id="search-input" placeholder="Search products...">
+        </div>
+        <div class="header-actions">
+            <button class="account-btn" title="Account">👤</button>
+            <button class="wishlist-header-btn" id="wishlist-btn" title="Wishlist">
+    🤍 <span id="wishlist-count">0</span>
+</button>
+            <div class="cart" id="cart-btn" title="Cart">🛒 <span id="cart-count">0</span></div>
+        </div>
+    </header>
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Discover Amazing Products</h1>
+        <p>Shop the latest collection of premium products with unbeatable prices and quality</p>
+        <button class="cta-btn">Shop Now</button>
+    </section>
+    <!-- Category Filter -->
+    <nav class="category-bar">
+        <button class="category-btn active" data-category="all">All</button>
+        <button class="category-btn" data-category="Electronics">Electronics</button>
+        <button class="category-btn" data-category="Clothing">Clothing</button>
+        <button class="category-btn" data-category="Home & Garden">Home & Garden</button>
+        <button class="category-btn" data-category="Sports">Sports</button>
+        <button class="category-btn" data-category="Books">Books</button>
+    </nav>
+    <!-- Product Grid -->
+    <main>
+        <h2 class="section-title">All Products</h2>
+        <div class="products" id="products-container">
+            <!-- Product cards rendered by JS -->
+        </div>
+    </main>
+    <!-- Modal for product details -->
+    <div id="modal-bg" class="modal-bg" style="display:none;">
+        <div class="modal" id="modal-content"></div>
+    </div>
+    <!-- Cart Slide-out -->
+    <div id="cart-panel" class="cart-panel">
+        <h2>Your Cart</h2>
+        <button class="cart-close" onclick="closeCart()">&times;</button>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-total" id="cart-total"></div>
+        <button class="cart-checkout-btn">Checkout</button>
+        <button class="cart-order-btn" onclick="placeOrder()">Place Order</button>
+    </div>
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+    <script src="script.js"></script>
+</body>
+</html>
